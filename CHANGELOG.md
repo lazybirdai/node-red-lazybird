@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-11-27)
+
+- The free plan now gives 3,000 credits to start: the README, the node help and the config dialog say so, and the out-of-credits error no longer mentions a monthly reset.
+
 ## 0.1.2 (2026-11-03)
 
 - README: the changelog link works on the Node-RED flow library page.

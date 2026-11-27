@@ -31,7 +31,7 @@ function errorMessage(status, body) {
       return 'Your Lazybird API key is not valid. Check the Lazybird config node.';
     case 422:
       return /credit/i.test(message)
-        ? 'You are out of Lazybird credits. Get more at lazybird.app/pricing, or wait for your monthly credits to reset.'
+        ? 'You are out of Lazybird credits. Get more at lazybird.app/pricing.'
         : `${message || 'Your plan does not allow this request.'} See lazybird.app/pricing.`;
     case 429:
       return body.retryAfterSeconds
