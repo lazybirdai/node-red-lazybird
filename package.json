@@ -1,7 +1,7 @@
 {
   "name": "@lazybirdai/node-red-lazybird",
-  "version": "0.1.3",
-  "description": "Node-RED node for Lazybird: turn text into natural AI speech (MP3) with 500+ voices in 150+ languages.",
+  "version": "0.1.4",
+  "description": "Node-RED node for Lazybird: turn text into realistic AI speech (MP3) in 80 languages, with voice cloning and voice design.",
   "license": "MIT",
   "homepage": "https://github.com/lazybirdai/node-red-lazybird#readme",
   "keywords": [

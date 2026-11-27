@@ -2,7 +2,7 @@
 
 A [Node-RED](https://nodered.org) node for [Lazybird](https://www.lazybird.app). It turns text into natural AI speech (MP3) in your flows, for announcements, alerts, home automation, voiceovers and anything else that should talk.
 
-Lazybird is an AI voiceover generator with 500+ voices in 150+ languages and accents, voice cloning, voice design and a [text to speech API](https://www.lazybird.app/text-to-speech-api).
+Lazybird is an AI voiceover generator with realistic voices in 80 languages, voice cloning, voice design and a [text to speech API](https://www.lazybird.app/text-to-speech-api).
 
 ![The lazybird speech node in the Node-RED editor](https://raw.githubusercontent.com/lazybirdai/node-red-lazybird/main/docs/editor.png)
 
